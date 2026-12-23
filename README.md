@@ -3,7 +3,7 @@
 **DragonFable, AdventureQuest and MechQuest on Android.** One app, three classic AEgames, made comfortable on a phone.
 
 > [!IMPORTANT]
-> **Download size:** `DreamQuest.apk`, about 66 MB.
+> **Download size:** `DreamQuest.apk`, about 11 MB.
 >
 > | | Minimum | Recommended |
 > | :--- | :--- | :--- |
@@ -21,8 +21,10 @@
 ## What you get
 
 - **All three games** in one app, loaded straight from the official servers.
-- **Phone-friendly controls:** side bars, a Touch UI for DragonFable, on-screen keyboard handling and controller support.
-- **Graphics options:** resolution, frame rate, upscaling, color and lighting effects, with a Vanilla switch to turn everything off.
+- **Phone-friendly controls:** side bars, a Touch UI for DragonFable, forgiving taps and on-screen keyboard handling.
+- **Controllers:** Bluetooth and USB pads in all three games and the menus.
+- **Graphics options:** Auto picks the best look for your phone, or set resolution, frame rate, upscaling, color and lighting effects yourself, with a Vanilla switch to turn everything off.
+- **DragonFable moves:** battle poses and walk styles for your hero. Looks only.
 - **Helpers:** a Today panel for your dailies, Monster Info and an in-app Guide.
 - **Stays alive in the background**, so switching apps does not log you out.
 
